@@ -528,6 +528,25 @@ function App() {
             <p>Software a la medida para tu negocio.</p>
             <a href="#inicio" className="back-top">Volver arriba ↑</a>
           </div>
+
+          <div className="social-links">
+            <a
+              href="https://www.youtube.com/@nexogestioncali"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              YouTube
+            </a>
+
+            <a
+              href="https://www.facebook.com/profile.php?id=61597123290272"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Facebook
+            </a>
+          </div>
+
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} NexoGestión Cali.</span>
             <span>Soluciones tecnológicas para empresas.</span>
